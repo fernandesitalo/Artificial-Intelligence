@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Compiled
+*.o
+*.out
+*.exe
+*.class
+
+# IDEs / OS
+.idea/
+.vscode/
+.DS_Store
